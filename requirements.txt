@@ -1,4 +1,4 @@
-functions-framework>=3.10.2,<4
+functions-framework>=3.10.3,<4
 google-genai>=2.34.0
 google-api-python-client>=2.204.0
 google-auth>=2.63.7
